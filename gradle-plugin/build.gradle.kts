@@ -4,6 +4,8 @@ plugins {
     alias(libs.plugins.gradle.plugin)
 }
 
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
 sourceSets {
     main {
         java.setSrcDirs(listOf("src"))

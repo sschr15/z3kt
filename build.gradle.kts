@@ -9,7 +9,7 @@ plugins {
 allprojects {
     apply(plugin = "maven-publish")
     group = "com.sschr15.z3kt"
-    version = "0.1.0-SNAPSHOT"
+    version = "0.1.0"
 }
 
 subprojects {
