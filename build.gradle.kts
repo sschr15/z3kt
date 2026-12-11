@@ -6,10 +6,12 @@ plugins {
     `maven-publish`
 }
 
+val snapshots = System.getenv("MAVEN_SNAPSHOTS")?.equals("true", ignoreCase = true) ?: false
+
 allprojects {
     apply(plugin = "maven-publish")
     group = "com.sschr15.z3kt"
-    version = "0.1.0"
+    version = "0.1.0" + if (snapshots) "-SNAPSHOT" else ""
 }
 
 subprojects {
